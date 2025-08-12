@@ -1,0 +1,13 @@
+{
+  "name": "procesamiento-de-csv-a-json-con-streams-y-manejo-de-errores",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "verify": "node verify.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
